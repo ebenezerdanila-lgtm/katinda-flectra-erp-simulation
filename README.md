@@ -144,7 +144,8 @@ katinda-flectra-erp/
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-ebenezerdanila--lgtm-0D0D1F?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=1E1B4B)](https://github.com/ebenezerdanila-lgtm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ebenezer%20C.%20Danila-0D0D1F?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=1E1B4B)](https://www.linkedin.com/in/danila-ebenezer-c-8a2296427)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ebenezer%20C.%20Danila-0D0D1F?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=1E1B4B)](www.linkedin.com/in/ebenezer-danila-8a2296427
+)
 
 <br>
 
